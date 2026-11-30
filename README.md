@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0191-number-of-1-bits) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/0338-counting-bits) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/RiddhiV14/LEETCODE-QUESTION/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
